@@ -3,7 +3,31 @@
 **A privacy-first, cloud-free ESP32-S3 desktop voice & text communicator.**  
 Talk directly between your desk and your phone using your own **Telegram Bot** or **local MQTT / Home Assistant** — with **zero relay servers**, **zero accounts**, and **zero subscriptions**.
 
-**Web Setup Portal (Desktop Chrome / Edge):** [https://setup.ulinklabs.com/](https://setup.ulinklabs.com/)
+[![Buy on Tindie](https://img.shields.io/badge/Buy%20on-Tindie-orange?style=for-the-badge&logo=shoppingcart&logoColor=white)](https://www.tindie.com/stores/ulink-lab/)
+[![Watch Demo on YouTube](https://img.shields.io/badge/Watch%20Demo-YouTube-red?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=hNtXe_Jm3ug)
+[![Web Setup Portal](https://img.shields.io/badge/Web%20Setup-setup.ulinklabs.com-0E7C66?style=for-the-badge&logo=googlechrome&logoColor=white)](https://setup.ulinklabs.com/)
+
+---
+
+## Hardware Photos
+
+| Two-Way Voice & Chat Screen | Standby Desk Clock |
+| :---: | :---: |
+| <img src="./assets/chat-screen.jpg" alt="U-Link Voice Desk Terminal chat screen with voice bubbles, emoji, and quick replies" width="340" /> | <img src="./assets/standby-clock.jpg" alt="U-Link Voice Desk Terminal crisp standby desk clock" width="340" /> |
+
+---
+
+## Video Demo
+
+[![U-Link Voice Desk Terminal Demo Video](https://img.youtube.com/vi/hNtXe_Jm3ug/maxresdefault.jpg)](https://www.youtube.com/watch?v=hNtXe_Jm3ug)
+
+[Watch the demo on YouTube](https://www.youtube.com/watch?v=hNtXe_Jm3ug)
+
+---
+
+## Where to Buy
+
+Available on Tindie: **[U-Link Hardware Lab on Tindie](https://www.tindie.com/stores/ulink-lab/)**
 
 ---
 
